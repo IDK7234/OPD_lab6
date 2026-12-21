@@ -34,4 +34,5 @@ jobs:
           token: ${{ secrets.GH_TOKEN }}
           generateReleaseNotes: true
           tag: ${{ github.ref_name }}
-          artifacts: /home/runner/.local/share/godot/builds/Windows Desktop/*
+          artifacts: "/home/runner/.local/share/godot/builds/Windows Desktop/*"
+          allowUpdates: true
