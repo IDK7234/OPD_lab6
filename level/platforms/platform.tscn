@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://cky6e5nl0nyod"]
+[gd_scene format=3 uid="uid://cky6e5nl0nyod"]
 
 [ext_resource type="Material" uid="uid://djwm5nol3d801" path="res://level/props/wind_sway.tres" id="1"]
 [ext_resource type="Texture2D" uid="uid://bxsmiv7k3fngt" path="res://level/platforms/moving_platform.webp" id="2"]
@@ -12,97 +12,108 @@
 [sub_resource type="RectangleShape2D" id="1"]
 size = Vector2(192, 27)
 
-[node name="Platform" type="AnimatableBody2D"]
+[node name="Platform" type="AnimatableBody2D" unique_id=2020940980]
 z_index = -1
 position = Vector2(-1, 0)
 collision_layer = 8
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1469068733]
 texture = ExtResource("2")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1585302695]
 position = Vector2(0, -7.5)
 shape = SubResource("1")
 one_way_collision = true
 
-[node name="g67" type="Sprite2D" parent="."]
+[node name="g67" type="Sprite2D" parent="." unique_id=1247520195]
+modulate = Color(0.94677156, 0.25989312, 0.9665285, 1)
 z_index = -1
 material = ExtResource("1")
 position = Vector2(77, -37)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("3")
 
-[node name="g69" type="Sprite2D" parent="."]
+[node name="g69" type="Sprite2D" parent="." unique_id=1353146888]
+modulate = Color(0.8698684, 0.8570392, 0.98492604, 1)
 z_index = -1
 material = ExtResource("1")
 position = Vector2(-1.99999, -38)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("3")
 
-[node name="g68" type="Sprite2D" parent="."]
+[node name="g68" type="Sprite2D" parent="." unique_id=409355868]
+modulate = Color(0.8698684, 0.8570392, 0.98492604, 1)
 z_index = -1
 material = ExtResource("1")
 position = Vector2(-52, -35)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("3")
 
-[node name="g1" type="Sprite2D" parent="."]
+[node name="g1" type="Sprite2D" parent="." unique_id=1122565362]
+modulate = Color(0.8698684, 0.8570392, 0.98492604, 1)
 z_index = -1
 material = ExtResource("1")
 position = Vector2(-36, -35)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("5")
 
-[node name="g3" type="Sprite2D" parent="."]
+[node name="g3" type="Sprite2D" parent="." unique_id=831214726]
+modulate = Color(0.8698684, 0.8570392, 0.98492604, 1)
 z_index = -1
 material = ExtResource("1")
 position = Vector2(-82, -33)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("5")
 
-[node name="g2" type="Sprite2D" parent="."]
+[node name="g2" type="Sprite2D" parent="." unique_id=70970114]
+modulate = Color(0.94677156, 0.25989312, 0.9665285, 1)
 z_index = -1
 material = ExtResource("1")
 position = Vector2(31, -36)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("5")
 
-[node name="g4" type="Sprite2D" parent="."]
+[node name="g4" type="Sprite2D" parent="." unique_id=1881085826]
+modulate = Color(0.8698684, 0.8570392, 0.98492604, 1)
 z_index = -1
 material = ExtResource("1")
 position = Vector2(-22, -30)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("5")
 
-[node name="g14" type="Sprite2D" parent="."]
+[node name="g14" type="Sprite2D" parent="." unique_id=333896134]
+modulate = Color(0.94677156, 0.25989312, 0.9665285, 1)
 z_index = -1
 material = ExtResource("1")
 position = Vector2(51, -38)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("4")
 
-[node name="g17" type="Sprite2D" parent="."]
+[node name="g17" type="Sprite2D" parent="." unique_id=444014495]
 z_index = -1
 material = ExtResource("1")
 position = Vector2(65, -32)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("4")
 
-[node name="g16" type="Sprite2D" parent="."]
+[node name="g16" type="Sprite2D" parent="." unique_id=1528456687]
+modulate = Color(0.94677156, 0.25989312, 0.9665285, 1)
 z_index = -1
 material = ExtResource("1")
 position = Vector2(17, -36)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("4")
 
-[node name="g15" type="Sprite2D" parent="."]
+[node name="g15" type="Sprite2D" parent="." unique_id=731928981]
+modulate = Color(0.8698684, 0.8570392, 0.98492604, 1)
 z_index = -1
 material = ExtResource("1")
 position = Vector2(-71, -35)
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("4")
 
-[node name="B3" type="Sprite2D" parent="."]
+[node name="B3" type="Sprite2D" parent="." unique_id=931413933]
+modulate = Color(1, 0.5757751, 1, 1)
 z_index = -2
 material = ExtResource("1")
 position = Vector2(-2, -58)
@@ -110,7 +121,9 @@ rotation = -3.14159
 scale = Vector2(1, -1)
 texture = ExtResource("6")
 
-[node name="B4" type="Sprite2D" parent="."]
+[node name="B4" type="Sprite2D" parent="." unique_id=1643120177]
+modulate = Color(0.5535536, 1, 1, 1)
+self_modulate = Color(0.5423631, 0.52368814, 1, 1)
 z_index = -2
 material = ExtResource("1")
 position = Vector2(37, -42)
@@ -118,55 +131,55 @@ rotation = -3.14159
 scale = Vector2(1, -1)
 texture = ExtResource("6")
 
-[node name="B5" type="Sprite2D" parent="."]
+[node name="B5" type="Sprite2D" parent="." unique_id=754421812]
 z_index = -2
 material = ExtResource("1")
 position = Vector2(-32, -41)
 texture = ExtResource("6")
 
-[node name="v31" type="Sprite2D" parent="."]
+[node name="v31" type="Sprite2D" parent="." unique_id=1202478527]
 z_index = 1
 material = ExtResource("1")
 position = Vector2(-21, 18)
 scale = Vector2(1, -1)
 texture = ExtResource("8")
 
-[node name="v35" type="Sprite2D" parent="."]
+[node name="v35" type="Sprite2D" parent="." unique_id=281174934]
 z_index = -1
 material = ExtResource("1")
 position = Vector2(35, 7)
 scale = Vector2(1, -1)
 texture = ExtResource("8")
 
-[node name="v32" type="Sprite2D" parent="."]
+[node name="v32" type="Sprite2D" parent="." unique_id=1533233400]
 z_index = 1
 material = ExtResource("1")
 position = Vector2(87, 16)
 scale = Vector2(1, -1)
 texture = ExtResource("8")
 
-[node name="v33" type="Sprite2D" parent="."]
+[node name="v33" type="Sprite2D" parent="." unique_id=1548015319]
 z_index = 1
 material = ExtResource("1")
 position = Vector2(-85, 15)
 scale = Vector2(1, -1)
 texture = ExtResource("7")
 
-[node name="v34" type="Sprite2D" parent="."]
+[node name="v34" type="Sprite2D" parent="." unique_id=963234020]
 z_index = 1
 material = ExtResource("1")
 position = Vector2(56, 18)
 scale = Vector2(1, -1)
 texture = ExtResource("7")
 
-[node name="v36" type="Sprite2D" parent="."]
+[node name="v36" type="Sprite2D" parent="." unique_id=169443466]
 z_index = -1
 material = ExtResource("1")
 position = Vector2(-9, 11)
 scale = Vector2(1, -1)
 texture = ExtResource("7")
 
-[node name="v37" type="Sprite2D" parent="."]
+[node name="v37" type="Sprite2D" parent="." unique_id=1735609957]
 z_index = -1
 material = ExtResource("1")
 position = Vector2(-61, 7)

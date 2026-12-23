@@ -375,6 +375,7 @@ position = Vector2(-47, 119)
 texture = ExtResource("19")
 
 [node name="f13" type="Sprite2D" parent="Grass" unique_id=464702261]
+modulate = Color(1, 0, 1, 1)
 z_index = -1
 material = ExtResource("18")
 position = Vector2(-447, -10)
@@ -429,6 +430,7 @@ position = Vector2(524, 70)
 texture = ExtResource("19")
 
 [node name="f4" type="Sprite2D" parent="Grass" unique_id=54326958]
+modulate = Color(0, 1, 1, 1)
 z_index = -1
 material = ExtResource("18")
 position = Vector2(973, -10)
@@ -1275,14 +1277,22 @@ position = Vector2(30, -10)
 position = Vector2(60, 0)
 
 [node name="CoinsArc4" type="Node2D" parent="Coins" unique_id=2028348116]
+light_mask = 512
+visibility_layer = 512
 position = Vector2(122, 406)
 
 [node name="Coin" parent="Coins/CoinsArc4" unique_id=822365494 instance=ExtResource("4")]
+light_mask = 512
+visibility_layer = 512
 
 [node name="Coin2" parent="Coins/CoinsArc4" unique_id=2138387237 instance=ExtResource("4")]
+light_mask = 512
+visibility_layer = 512
 position = Vector2(30, -10)
 
 [node name="Coin3" parent="Coins/CoinsArc4" unique_id=1757153701 instance=ExtResource("4")]
+light_mask = 512
+visibility_layer = 512
 position = Vector2(60, 0)
 
 [node name="CoinsArc3" type="Node2D" parent="Coins" unique_id=845782775]
@@ -1353,60 +1363,70 @@ position = Vector2(395, 53)
 [node name="Trees" type="Node" parent="." unique_id=247827690]
 
 [node name="T1" type="Sprite2D" parent="Trees" unique_id=1705170673]
+modulate = Color(1, 0, 1, 1)
 z_index = 1
 material = ExtResource("18")
 position = Vector2(587, 586)
 texture = ExtResource("14")
 
 [node name="T4" type="Sprite2D" parent="Trees" unique_id=1296060127]
+self_modulate = Color(0, 1, 1, 1)
 z_index = 1
 material = ExtResource("18")
 position = Vector2(282, 11)
 texture = ExtResource("14")
 
 [node name="T7" type="Sprite2D" parent="Trees" unique_id=1198488603]
+modulate = Color(0, 0.86875856, 1, 1)
 z_index = 1
 material = ExtResource("18")
 position = Vector2(3, 77)
 texture = ExtResource("14")
 
 [node name="T8" type="Sprite2D" parent="Trees" unique_id=1027801479]
+modulate = Color(1, 0, 1, 1)
 z_index = 1
 material = ExtResource("18")
 position = Vector2(-315, -51)
 texture = ExtResource("14")
 
 [node name="T10" type="Sprite2D" parent="Trees" unique_id=1295849835]
+modulate = Color(0, 1, 1, 1)
 z_index = 1
 material = ExtResource("18")
 position = Vector2(1140, -48)
 texture = ExtResource("14")
 
 [node name="T2" type="Sprite2D" parent="Trees" unique_id=1695817501]
+modulate = Color(1, 0, 1, 1)
 z_index = 1
 material = ExtResource("18")
 position = Vector2(168, 266)
 texture = ExtResource("15")
 
 [node name="T6" type="Sprite2D" parent="Trees" unique_id=1349032891]
+modulate = Color(0, 1, 1, 1)
 z_index = 1
 material = ExtResource("18")
 position = Vector2(422, 9)
 texture = ExtResource("15")
 
 [node name="T3" type="Sprite2D" parent="Trees" unique_id=1900254316]
+modulate = Color(0, 1, 1, 1)
 z_index = 1
 material = ExtResource("18")
 position = Vector2(1011, -50)
 texture = ExtResource("15")
 
 [node name="T9" type="Sprite2D" parent="Trees" unique_id=390697837]
+modulate = Color(1, 0, 1, 1)
 z_index = 1
 material = ExtResource("18")
 position = Vector2(-406, -49)
 texture = ExtResource("15")
 
 [node name="T5" type="Sprite2D" parent="Trees" unique_id=676462682]
+self_modulate = Color(1, 0.5917481, 1, 1)
 z_index = 1
 material = ExtResource("18")
 position = Vector2(129, 588)
@@ -1457,6 +1477,7 @@ position = Vector2(-75, 628)
 texture = ExtResource("16")
 
 [node name="B11" type="Sprite2D" parent="Bushes" unique_id=2077590941]
+modulate = Color(1, 0, 1, 1)
 z_index = -2
 material = ExtResource("18")
 position = Vector2(-230, -10)
@@ -1469,6 +1490,7 @@ position = Vector2(162, 66)
 texture = ExtResource("16")
 
 [node name="B12" type="Sprite2D" parent="Bushes" unique_id=1986644123]
+modulate = Color(0, 1, 1, 1)
 z_index = -2
 material = ExtResource("18")
 position = Vector2(927, -3)
@@ -1492,6 +1514,7 @@ texture = ExtResource("16")
 offset = Vector2(35.3364, -1.40192)
 
 [node name="B10" type="Sprite2D" parent="Bushes" unique_id=1648186012]
+modulate = Color(1, 0, 1, 1)
 z_index = -2
 material = ExtResource("18")
 position = Vector2(-233, -2)
@@ -1501,12 +1524,14 @@ texture = ExtResource("16")
 offset = Vector2(35.3364, -1.40192)
 
 [node name="B31" type="Sprite2D" parent="Bushes" unique_id=1144082422]
+modulate = Color(1, 0, 1, 1)
 z_index = -2
 material = ExtResource("18")
 position = Vector2(-498.685, -14.4639)
 texture = ExtResource("16")
 
 [node name="B32" type="Sprite2D" parent="Bushes" unique_id=1426257594]
+modulate = Color(1, 0, 1, 1)
 z_index = -2
 material = ExtResource("18")
 position = Vector2(-501.685, -6.46387)
@@ -1516,12 +1541,14 @@ texture = ExtResource("16")
 offset = Vector2(35.3364, -1.40192)
 
 [node name="B33" type="Sprite2D" parent="Bushes" unique_id=1810140719]
+modulate = Color(0, 1, 1, 1)
 z_index = -2
 material = ExtResource("18")
 position = Vector2(1141.31, -16.4639)
 texture = ExtResource("16")
 
 [node name="B34" type="Sprite2D" parent="Bushes" unique_id=2047368144]
+modulate = Color(0, 1, 1, 1)
 z_index = -2
 material = ExtResource("18")
 position = Vector2(1138.31, -8.46387)
@@ -1677,6 +1704,7 @@ position = Vector2(240, 426)
 texture = ExtResource("17")
 
 [node name="R10" type="Sprite2D" parent="Rocks" unique_id=1654459041]
+modulate = Color(0.07445666, 0.14179192, 0.14179192, 1)
 z_index = -2
 position = Vector2(428, 182)
 texture = ExtResource("17")
@@ -1717,11 +1745,13 @@ position = Vector2(558, 62)
 texture = ExtResource("17")
 
 [node name="R4" type="Sprite2D" parent="Rocks" unique_id=663389396]
+modulate = Color(0, 1, 1, 1)
 z_index = -2
 position = Vector2(1048, -17)
 texture = ExtResource("17")
 
 [node name="R13" type="Sprite2D" parent="Rocks" unique_id=1831146094]
+modulate = Color(1, 0, 1, 1)
 z_index = -2
 position = Vector2(-356, -17)
 texture = ExtResource("17")
